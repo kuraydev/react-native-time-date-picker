@@ -1,6 +1,6 @@
 {
   "name": "react-native-time-date-picker",
-  "version": "1.1.0",
+  "version": "1.2.1",
   "description": "Easy to use time and date picker with lots of options for React Native.",
   "main": "./build/dist/index.js",
   "repository": "git@github.com:WrathChaos/react-native-time-date-picker.git",
@@ -56,5 +56,22 @@
     "semantic-release": "semantic-release",
     "copy:assets": "cpx 'lib/local-assets/**' './build/dist/local-assets'",
     "copy:package": "cpx '../package.json' '../build/dist/'"
-  }
+  },
+  "peerDependencies": {
+    "react": ">=17.0.0",
+    "react-native": ">=0.64.0"
+  },
+  "types": "./build/dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./build/dist/index.d.ts",
+      "default": "./build/dist/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "build",
+    "!build/dist/package.json",
+    "!build/dist/tsconfig.tsbuildinfo"
+  ]
 }
